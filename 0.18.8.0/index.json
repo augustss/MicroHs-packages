@@ -1,0 +1,2279 @@
+{
+  "compiler": "mhs-0.18.8.0",
+  "packages": [
+    {
+      "file": "Diff-2.0.1.pkg",
+      "name": "Diff",
+      "version": "2.0.1",
+      "size": 19702,
+      "sha256": "9f66fc902244e5ffed0a4300a47f7320a81bbc1b526b6a0118ba9536002d2941",
+      "depends": [
+        "pretty-1.1.3.6",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Algorithm.Diff",
+        "Data.Algorithm.DiffContext",
+        "Data.Algorithm.DiffOutput"
+      ]
+    },
+    {
+      "file": "HUnit-1.6.2.0.pkg",
+      "name": "HUnit",
+      "version": "1.6.2.0",
+      "size": 17972,
+      "sha256": "23f0c3e963f89348e736d55645521309aaf17e8ac78e750ec634414bd72ccf96",
+      "depends": [
+        "call-stack-0.4.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Test.HUnit",
+        "Test.HUnit.Base",
+        "Test.HUnit.Lang",
+        "Test.HUnit.Terminal",
+        "Test.HUnit.Text"
+      ]
+    },
+    {
+      "file": "PSQueue-1.2.2.pkg",
+      "name": "PSQueue",
+      "version": "1.2.2",
+      "size": 20050,
+      "sha256": "992aa09e8e3d1242580095caf66d90d307db0ae207e0b20fa0839453e238d2f7",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.PSQueue",
+        "Data.PSQueue.Internal"
+      ]
+    },
+    {
+      "file": "QuickCheck-2.19.0.0.pkg",
+      "name": "QuickCheck",
+      "version": "2.19.0.0",
+      "size": 156403,
+      "sha256": "e8630914235869996fd86571ffb2780fece09dbe49d9dd28f9bc37bf9241f2aa",
+      "depends": [
+        "containers-0.8.1",
+        "mtl-2.3.2",
+        "transformers-0.6.2.0",
+        "splitmix-0.1.3.2",
+        "time-1.15",
+        "random-mhs-1.3.2.2",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Test.QuickCheck",
+        "Test.QuickCheck.Arbitrary",
+        "Test.QuickCheck.Compat",
+        "Test.QuickCheck.Exception",
+        "Test.QuickCheck.Features",
+        "Test.QuickCheck.Function",
+        "Test.QuickCheck.Gen",
+        "Test.QuickCheck.Gen.Unsafe",
+        "Test.QuickCheck.Modifiers",
+        "Test.QuickCheck.Monadic",
+        "Test.QuickCheck.Monoids",
+        "Test.QuickCheck.Poly",
+        "Test.QuickCheck.Property",
+        "Test.QuickCheck.Random",
+        "Test.QuickCheck.State",
+        "Test.QuickCheck.Test",
+        "Test.QuickCheck.Text"
+      ]
+    },
+    {
+      "file": "StateVar-1.2.2.pkg",
+      "name": "StateVar",
+      "version": "1.2.2",
+      "size": 7130,
+      "sha256": "85ee442b4e2a8b58dbfd85bfe23bb0dd61ed5ea9f185be07e430bb94a7c157c3",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.StateVar"
+      ]
+    },
+    {
+      "file": "ansi-terminal-1.1.5.pkg",
+      "name": "ansi-terminal",
+      "version": "1.1.5",
+      "size": 13409,
+      "sha256": "1e796acc52f0750fdb28fb947b0da879819d4892ea8dcf100be694e415b6134e",
+      "depends": [
+        "ansi-terminal-types-1.1.3",
+        "colour-2.3.7",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.Console.ANSI"
+      ]
+    },
+    {
+      "file": "ansi-terminal-types-1.1.3.pkg",
+      "name": "ansi-terminal-types",
+      "version": "1.1.3",
+      "size": 17108,
+      "sha256": "afd06ecc2599f8999aa39bd353a4f7bceffdbdb822f44eac3405d49a689ad7f8",
+      "depends": [
+        "colour-2.3.7",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.Console.ANSI.Codes",
+        "System.Console.ANSI.Types"
+      ]
+    },
+    {
+      "file": "assoc-1.1.1.pkg",
+      "name": "assoc",
+      "version": "1.1.1",
+      "size": 4186,
+      "sha256": "09ef791a5f0ffca129928c5a853781e8dfbf2864f252dac3102c40670f6898ac",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Bifunctor.Assoc",
+        "Data.Bifunctor.Swap"
+      ]
+    },
+    {
+      "file": "async-2.2.6.pkg",
+      "name": "async",
+      "version": "2.2.6",
+      "size": 24015,
+      "sha256": "8fb746768177b29f37edc87c40b72c5c28d0aef89521c0f1637db056b0215a6f",
+      "depends": [
+        "unordered-containers-0.2.21.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Concurrent.Async",
+        "Control.Concurrent.Async.Internal",
+        "Control.Concurrent.Async.Warden",
+        "Control.Concurrent.Stream"
+      ]
+    },
+    {
+      "file": "base-0.18.8.0.pkg",
+      "name": "base",
+      "version": "0.18.8.0",
+      "size": 1004894,
+      "sha256": "205d71c3a854f4fc1f1c7e5455725b24e60d979a25748e26542a8db9fb687965",
+      "depends": [],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Applicative",
+        "Control.Arrow",
+        "Control.Category",
+        "Control.Concurrent",
+        "Control.Concurrent.Chan",
+        "Control.Concurrent.MVar",
+        "Control.Concurrent.QSem",
+        "Control.Concurrent.QSemN",
+        "Control.Concurrent.STM",
+        "Control.Concurrent.STM.TBQueue",
+        "Control.Concurrent.STM.TChan",
+        "Control.Concurrent.STM.TMVar",
+        "Control.Concurrent.STM.TQueue",
+        "Control.Concurrent.STM.TVar",
+        "Control.DeepSeq",
+        "Control.DeepSeq.Class",
+        "Control.Error",
+        "Control.Exception",
+        "Control.Exception.Base",
+        "Control.Monad",
+        "Control.Monad.Fail",
+        "Control.Monad.Fix",
+        "Control.Monad.IO.Class",
+        "Control.Monad.ST",
+        "Control.Monad.ST.Lazy",
+        "Control.Monad.ST.Lazy.Unsafe",
+        "Control.Monad.ST.Strict",
+        "Control.Monad.ST.Unsafe",
+        "Control.Monad.STM",
+        "Control.Monad.ST_Type",
+        "Control.Monad.Zip",
+        "Control.WrappedMonad",
+        "Data.Any",
+        "Data.Array",
+        "Data.Array.Base",
+        "Data.Array.Byte",
+        "Data.Array.IArray",
+        "Data.Array.IO",
+        "Data.Array.IO.Internals",
+        "Data.Array.IO.Safe",
+        "Data.Array.MArray",
+        "Data.Array.MArray.Safe",
+        "Data.Array.ST",
+        "Data.Array.ST.Safe",
+        "Data.Array.Storable",
+        "Data.Array.Storable.Internals",
+        "Data.Array.Storable.Safe",
+        "Data.Array.Unboxed",
+        "Data.Array.Unsafe",
+        "Data.Bifoldable",
+        "Data.Bifoldable1",
+        "Data.Bifunctor",
+        "Data.Bitraversable",
+        "Data.Bits",
+        "Data.Bool",
+        "Data.Bounded",
+        "Data.ByteString",
+        "Data.ByteString.Builder",
+        "Data.ByteString.Builder.Extra",
+        "Data.ByteString.Builder.RealFloat",
+        "Data.ByteString.Char8",
+        "Data.ByteString.Internal",
+        "Data.ByteString.Lazy",
+        "Data.ByteString.Lazy.Char8",
+        "Data.ByteString.Lazy.Internal",
+        "Data.ByteString.Short",
+        "Data.ByteString.Short.Internal",
+        "Data.ByteString.Unsafe",
+        "Data.Char",
+        "Data.Char.Unicode",
+        "Data.Coerce",
+        "Data.Complex",
+        "Data.Constraint",
+        "Data.Data",
+        "Data.Double",
+        "Data.Dynamic",
+        "Data.Either",
+        "Data.Enum",
+        "Data.Enum_Class",
+        "Data.Eq",
+        "Data.Fixed",
+        "Data.Float",
+        "Data.Floating",
+        "Data.Foldable",
+        "Data.Foldable1",
+        "Data.Fractional",
+        "Data.Function",
+        "Data.Functor",
+        "Data.Functor.Classes",
+        "Data.Functor.Compose",
+        "Data.Functor.Const",
+        "Data.Functor.Contravariant",
+        "Data.Functor.Identity",
+        "Data.Functor.Product",
+        "Data.Functor.Sum",
+        "Data.Hashable",
+        "Data.Hashable.Class",
+        "Data.Hashable.Lifted",
+        "Data.IORef",
+        "Data.Int",
+        "Data.Int.Int",
+        "Data.Int.Int16",
+        "Data.Int.Int32",
+        "Data.Int.Int64",
+        "Data.Int.Int8",
+        "Data.Integer",
+        "Data.Integral",
+        "Data.Ix",
+        "Data.Kind",
+        "Data.List",
+        "Data.List.NonEmpty",
+        "Data.Maybe",
+        "Data.Monoid",
+        "Data.Num",
+        "Data.OldList",
+        "Data.Ord",
+        "Data.Proxy",
+        "Data.Ratio",
+        "Data.Real",
+        "Data.RealFloat",
+        "Data.RealFrac",
+        "Data.Records",
+        "Data.STRef",
+        "Data.STRef.Lazy",
+        "Data.STRef.Strict",
+        "Data.Semigroup",
+        "Data.String",
+        "Data.String.Interpolate",
+        "Data.String.Interpolate.Basic",
+        "Data.String.Interpolate.ShowS",
+        "Data.Text",
+        "Data.Text.Encoding",
+        "Data.Text.Foreign",
+        "Data.Text.IO",
+        "Data.Text.Lazy",
+        "Data.Text.Lazy.Builder",
+        "Data.Text.Lazy.IO",
+        "Data.Traversable",
+        "Data.Tuple",
+        "Data.Tuple.Instances",
+        "Data.Type.Coercion",
+        "Data.Type.Equality",
+        "Data.TypeLits",
+        "Data.Typeable",
+        "Data.Unique",
+        "Data.Version",
+        "Data.Void",
+        "Data.Word",
+        "Data.Word.Word",
+        "Data.Word.Word16",
+        "Data.Word.Word32",
+        "Data.Word.Word64",
+        "Data.Word.Word8",
+        "Data.ZipList",
+        "Debug.Trace",
+        "Foreign",
+        "Foreign.C",
+        "Foreign.C.ConstPtr",
+        "Foreign.C.Error",
+        "Foreign.C.String",
+        "Foreign.C.Types",
+        "Foreign.Concurrent",
+        "Foreign.ForeignPtr",
+        "Foreign.ForeignPtr.Unsafe",
+        "Foreign.Marshal",
+        "Foreign.Marshal.Alloc",
+        "Foreign.Marshal.Array",
+        "Foreign.Marshal.Error",
+        "Foreign.Marshal.Pool",
+        "Foreign.Marshal.Utils",
+        "Foreign.Ptr",
+        "Foreign.StablePtr",
+        "Foreign.Storable",
+        "GHC.Base",
+        "GHC.Conc",
+        "GHC.Conc.Sync",
+        "GHC.Exts",
+        "GHC.Fingerprint",
+        "GHC.Float",
+        "GHC.Foreign",
+        "GHC.Generics",
+        "GHC.IO",
+        "GHC.IO.Buffer",
+        "GHC.IO.Encoding",
+        "GHC.IO.Encoding.Failure",
+        "GHC.IO.Encoding.Iconv",
+        "GHC.IO.Encoding.Latin1",
+        "GHC.IO.Encoding.Types",
+        "GHC.IO.Encoding.UTF16",
+        "GHC.IO.Encoding.UTF32",
+        "GHC.IO.Encoding.UTF8",
+        "GHC.IO.Exception",
+        "GHC.IO.String",
+        "GHC.IORef",
+        "GHC.Integer",
+        "GHC.Internal.Conc.Signal",
+        "GHC.Internal.IO.Device",
+        "GHC.Internal.Types",
+        "GHC.Magic",
+        "GHC.ResponseFile",
+        "GHC.ST",
+        "GHC.Stack",
+        "GHC.TopHandler",
+        "GHC.TypeLits",
+        "GHC.Types",
+        "GHC.Wasm.Prim",
+        "GHC.Word",
+        "Language.Haskell.TH.Quote",
+        "Language.Haskell.TH.Syntax",
+        "Math.NumberTheory.Logarithms",
+        "Mhs.Arr",
+        "Mhs.Array",
+        "Mhs.Builtin",
+        "Mhs.Compile",
+        "Mhs.Engine",
+        "Mhs.Extract",
+        "Mhs.MutArr",
+        "Mhs.MutUArr",
+        "Mhs.Print",
+        "Mhs.Reflect",
+        "Mhs.StaticPtr",
+        "Mhs.Text.ParserComb",
+        "Mhs.Text.PrettyPrint.HughesPJLite",
+        "Mhs.Text.PrettyPrint.HughesPJLiteClass",
+        "Mhs.UArr",
+        "Mhs.Wasm.Prim",
+        "Mhs.WordMap",
+        "MiniPrelude",
+        "Numeric",
+        "Numeric.FormatFloat",
+        "Numeric.Natural",
+        "Prelude",
+        "Primitives",
+        "System.CPUTime",
+        "System.Cmd",
+        "System.Compress",
+        "System.Compress.ByteString",
+        "System.Console.GetOpt",
+        "System.Directory",
+        "System.Environment",
+        "System.Environment.Blank",
+        "System.Exit",
+        "System.FilePath",
+        "System.IO",
+        "System.IO.Base",
+        "System.IO.Error",
+        "System.IO.FD",
+        "System.IO.MD5",
+        "System.IO.PrintOrRun",
+        "System.IO.Serialize",
+        "System.IO.Serialize.TypeDescr",
+        "System.IO.StringHandle",
+        "System.IO.TimeMilli",
+        "System.IO.Transducers",
+        "System.IO.Unsafe",
+        "System.Info",
+        "System.Mem",
+        "System.Mem.Weak",
+        "System.Posix.Internals",
+        "System.Posix.Types",
+        "System.Process",
+        "System.RTS",
+        "System.Timeout",
+        "Text.ParserCombinators.ReadP",
+        "Text.ParserCombinators.ReadPrec",
+        "Text.Printf",
+        "Text.Read",
+        "Text.Read.Lex",
+        "Text.Show",
+        "Text.Show.Functions",
+        "Unsafe.Coerce"
+      ]
+    },
+    {
+      "file": "base-orphans-0.9.4.pkg",
+      "name": "base-orphans",
+      "version": "0.9.4",
+      "size": 1567,
+      "sha256": "24408fd2b74a746cc6f2fd7d97a0719d99641b72d5977a1abb4a705c93c90364",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Orphans"
+      ]
+    },
+    {
+      "file": "bifunctor-classes-compat-0.1.1.pkg",
+      "name": "bifunctor-classes-compat",
+      "version": "0.1.1",
+      "size": 122,
+      "sha256": "20b4b3eee45b8b9e4a289d3c7f6ed4162108ad69656313b2f590b2f627beec67",
+      "depends": [],
+      "linkerOpts": [],
+      "exposedModules": []
+    },
+    {
+      "file": "bimap-0.4.0.pkg",
+      "name": "bimap",
+      "version": "0.4.0",
+      "size": 14408,
+      "sha256": "8340128a978c31ab578608b794ba268ad148eb72d8a7f9c4e9738bf177133fdb",
+      "depends": [
+        "containers-0.8.1",
+        "transformers-0.6.2.0",
+        "mtl-2.3.2",
+        "exceptions-0.10.11",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Bimap"
+      ]
+    },
+    {
+      "file": "binary-0.8.9.2.pkg",
+      "name": "binary",
+      "version": "0.8.9.2",
+      "size": 48792,
+      "sha256": "20e158f4c39bb4126bba0cb7afcec71767fe003692e0c70cad6c0d019f240ba0",
+      "depends": [
+        "containers-0.8.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Binary",
+        "Data.Binary.Builder",
+        "Data.Binary.Get",
+        "Data.Binary.Get.Internal",
+        "Data.Binary.Get.Internal.Buf",
+        "Data.Binary.Put"
+      ]
+    },
+    {
+      "file": "byteable-0.1.1.pkg",
+      "name": "byteable",
+      "version": "0.1.1",
+      "size": 3148,
+      "sha256": "6042b266ea58a3e9f79cf6eb8b30622ade066638ef4823bbe70c9010f6b1929b",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Byteable"
+      ]
+    },
+    {
+      "file": "bytestring-builder-0.10.8.2.0.pkg",
+      "name": "bytestring-builder",
+      "version": "0.10.8.2.0",
+      "size": 122,
+      "sha256": "69c633664ac7ae892d04b0fdd344b74c9352222a569f5476ac97baa027554867",
+      "depends": [],
+      "linkerOpts": [],
+      "exposedModules": []
+    },
+    {
+      "file": "call-stack-0.4.0.pkg",
+      "name": "call-stack",
+      "version": "0.4.0",
+      "size": 2918,
+      "sha256": "d7026a669179067be7c91dbfcc97c1d9beb786380878cb965dd5cd771bcb7c47",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.CallStack"
+      ]
+    },
+    {
+      "file": "case-insensitive-1.2.2.0.pkg",
+      "name": "case-insensitive",
+      "version": "1.2.2.0",
+      "size": 7560,
+      "sha256": "732e5f6918011d1fc670071bf2d69b6b1de68f84d6b47a63c0b2de568784138c",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.CaseInsensitive",
+        "Data.CaseInsensitive.Unsafe"
+      ]
+    },
+    {
+      "file": "casing-0.1.4.1.pkg",
+      "name": "casing",
+      "version": "0.1.4.1",
+      "size": 5331,
+      "sha256": "d30acbfc855cc030b8aa5cbce16bd250ce55e0333e085cdab119aabb41f41086",
+      "depends": [
+        "split-0.2.5.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.Casing"
+      ]
+    },
+    {
+      "file": "character-ps-0.1.pkg",
+      "name": "character-ps",
+      "version": "0.1",
+      "size": 31198,
+      "sha256": "49a629678685883bdee71f99783df40b5b0bc6f0262c4f4cda575ef39a96e4d7",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Char.Patterns",
+        "Data.Word16.Patterns",
+        "Data.Word8.Patterns"
+      ]
+    },
+    {
+      "file": "clock-0.8.4.pkg",
+      "name": "clock",
+      "version": "0.8.4",
+      "size": 12047,
+      "sha256": "784967e7d091b1ffea88cb0eb856a1e0d79104d5e4583099e708d872824fe815",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.Clock",
+        "System.Clock.Seconds"
+      ]
+    },
+    {
+      "file": "colour-2.3.7.pkg",
+      "name": "colour",
+      "version": "2.3.7",
+      "size": 58166,
+      "sha256": "ea304d472d8bcb0ac1a43dfb489a9df4429b6460c41f647fed756fcf2a213dfb",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Colour",
+        "Data.Colour.CIE",
+        "Data.Colour.CIE.Illuminant",
+        "Data.Colour.Names",
+        "Data.Colour.Ok",
+        "Data.Colour.RGBSpace",
+        "Data.Colour.RGBSpace.HSL",
+        "Data.Colour.RGBSpace.HSV",
+        "Data.Colour.SRGB",
+        "Data.Colour.SRGB.Linear"
+      ]
+    },
+    {
+      "file": "comonad-5.0.10.pkg",
+      "name": "comonad",
+      "version": "5.0.10",
+      "size": 30221,
+      "sha256": "e3a822d5dbd86dfc1530921563bd13f58d1066d4a7fddac54db8acb61eb08de2",
+      "depends": [
+        "indexed-traversable-0.1.4",
+        "distributive-0.6.3",
+        "containers-0.8.1",
+        "tagged-0.9",
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Comonad",
+        "Control.Comonad.Env",
+        "Control.Comonad.Env.Class",
+        "Control.Comonad.Hoist.Class",
+        "Control.Comonad.Identity",
+        "Control.Comonad.Store",
+        "Control.Comonad.Store.Class",
+        "Control.Comonad.Traced",
+        "Control.Comonad.Traced.Class",
+        "Control.Comonad.Trans.Class",
+        "Control.Comonad.Trans.Env",
+        "Control.Comonad.Trans.Identity",
+        "Control.Comonad.Trans.Store",
+        "Control.Comonad.Trans.Traced",
+        "Data.Functor.Composition"
+      ]
+    },
+    {
+      "file": "composition-2.0.pkg",
+      "name": "composition",
+      "version": "2.0",
+      "size": 4908,
+      "sha256": "72447fc85869d72eb6e6bc25d959bc865b2c03a6067f28369681823ae9b9a6e4",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Composition"
+      ]
+    },
+    {
+      "file": "containers-0.8.1.pkg",
+      "name": "containers",
+      "version": "0.8.1",
+      "size": 304150,
+      "sha256": "0f81f2628b8def72f1bdbd618791b64847cdae7071ca32acf29b89493639a0de",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Containers.ListUtils",
+        "Data.Graph",
+        "Data.IntMap",
+        "Data.IntMap.Internal",
+        "Data.IntMap.Internal.Debug",
+        "Data.IntMap.Lazy",
+        "Data.IntMap.Merge.Lazy",
+        "Data.IntMap.Merge.Strict",
+        "Data.IntMap.Strict",
+        "Data.IntMap.Strict.Internal",
+        "Data.IntSet",
+        "Data.IntSet.Internal",
+        "Data.IntSet.Internal.IntTreeCommons",
+        "Data.Map",
+        "Data.Map.Internal",
+        "Data.Map.Internal.Debug",
+        "Data.Map.Lazy",
+        "Data.Map.Merge.Lazy",
+        "Data.Map.Merge.Set.Internal",
+        "Data.Map.Merge.Set.Lazy",
+        "Data.Map.Merge.Set.Strict",
+        "Data.Map.Merge.Strict",
+        "Data.Map.Strict",
+        "Data.Map.Strict.Internal",
+        "Data.Sequence",
+        "Data.Sequence.Internal",
+        "Data.Sequence.Internal.Sorting",
+        "Data.Set",
+        "Data.Set.Internal",
+        "Data.Set.Merge",
+        "Data.Tree"
+      ]
+    },
+    {
+      "file": "contravariant-1.5.6.pkg",
+      "name": "contravariant",
+      "version": "1.5.6",
+      "size": 15118,
+      "sha256": "5d29caae0fe407cd019321669aeee2e5b1c8eb75f92a5755766236bee4c31c48",
+      "depends": [
+        "StateVar-1.2.2",
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Functor.Contravariant.Compose",
+        "Data.Functor.Contravariant.Divisible"
+      ]
+    },
+    {
+      "file": "cpphs-1.20.10.pkg",
+      "name": "cpphs",
+      "version": "1.20.10",
+      "size": 43155,
+      "sha256": "712c14f045f39e35525be4eaa8a678d6776e99a55549740db488677988fe3314",
+      "depends": [
+        "time-1.15",
+        "polyparse-1.13.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Language.Preprocessor.Cpphs",
+        "Language.Preprocessor.Unlit"
+      ]
+    },
+    {
+      "file": "cpu-0.1.2.pkg",
+      "name": "cpu",
+      "version": "0.1.2",
+      "size": 5233,
+      "sha256": "f94abfee23360556c4ad15a58cc2befb2c844abb9de93b34d824dcefc3239888",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.Arch",
+        "System.Cpuid",
+        "System.Endian"
+      ]
+    },
+    {
+      "file": "data-accessor-0.2.3.1.pkg",
+      "name": "data-accessor",
+      "version": "0.2.3.1",
+      "size": 16625,
+      "sha256": "1d102c8438f8a9e91607f45a90d4117e47e36906d8060524d3e375460ebbb4ed",
+      "depends": [
+        "containers-0.8.1",
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Accessor",
+        "Data.Accessor.Basic",
+        "Data.Accessor.BinaryRead",
+        "Data.Accessor.Container",
+        "Data.Accessor.MonadState",
+        "Data.Accessor.Show",
+        "Data.Accessor.Tuple"
+      ]
+    },
+    {
+      "file": "data-array-byte-0.1.0.2.pkg",
+      "name": "data-array-byte",
+      "version": "0.1.0.2",
+      "size": 116,
+      "sha256": "e1cf5efc48c7fdad0c18929ef0f6bce823ca873053d52c748b4733a6152596c3",
+      "depends": [],
+      "linkerOpts": [],
+      "exposedModules": []
+    },
+    {
+      "file": "data-binary-ieee754-0.4.4.pkg",
+      "name": "data-binary-ieee754",
+      "version": "0.4.4",
+      "size": 4438,
+      "sha256": "12402599fa04da322e205af8f66b0cdb674bf6bd7119a9f1c330995dbb12a9e6",
+      "depends": [
+        "containers-0.8.1",
+        "binary-0.8.9.2",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Binary.IEEE754"
+      ]
+    },
+    {
+      "file": "data-default-0.8.0.2.pkg",
+      "name": "data-default",
+      "version": "0.8.0.2",
+      "size": 10862,
+      "sha256": "6b45d038152d8540806c7856b2d6a708956b864c9349eec2534fa6ba85a6a464",
+      "depends": [
+        "containers-0.8.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Default",
+        "Data.Default.Internal"
+      ]
+    },
+    {
+      "file": "data-default-class-0.2.0.0.pkg",
+      "name": "data-default-class",
+      "version": "0.2.0.0",
+      "size": 2687,
+      "sha256": "22635586e41dbc02f6723edea835158d46679953a22605c55b6ed09ff530db5f",
+      "depends": [
+        "containers-0.8.1",
+        "data-default-0.8.0.2",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Default.Class"
+      ]
+    },
+    {
+      "file": "data-ordlist-0.4.7.0.pkg",
+      "name": "data-ordlist",
+      "version": "0.4.7.0",
+      "size": 7889,
+      "sha256": "8880b6a9b531139666b85588dd43bd250d47227aed4d3f82837cd7a7bd6038c3",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.List.Ordered"
+      ]
+    },
+    {
+      "file": "distributive-0.6.3.pkg",
+      "name": "distributive",
+      "version": "0.6.3",
+      "size": 9869,
+      "sha256": "46bc831d7303ffd9e14cdc4bf8e90fc465ea02cc3485c7c592b84cf38b2e8b38",
+      "depends": [
+        "tagged-0.9",
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Distributive",
+        "Data.Distributive.Generic"
+      ]
+    },
+    {
+      "file": "dlist-1.0.pkg",
+      "name": "dlist",
+      "version": "1.0",
+      "size": 13160,
+      "sha256": "8b1bf66a3d27e7d54b6fd1ca3069027f42e2697812fbba13896c2e57e885eba6",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.DList",
+        "Data.DList.DNonEmpty",
+        "Data.DList.Unsafe"
+      ]
+    },
+    {
+      "file": "edit-distance-0.2.2.1.pkg",
+      "name": "edit-distance",
+      "version": "0.2.2.1",
+      "size": 13244,
+      "sha256": "40be26bc50691d1aea22a8655a0272a18efe4c88987ae54be58af1da817f878b",
+      "depends": [
+        "containers-0.8.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.EditDistance"
+      ]
+    },
+    {
+      "file": "exceptions-0.10.11.pkg",
+      "name": "exceptions",
+      "version": "0.10.11",
+      "size": 22681,
+      "sha256": "a2fa9598ade43fde584a5e33d869e2eb218e4cda0718284e5fb138e523d10c22",
+      "depends": [
+        "mtl-2.3.2",
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.Catch",
+        "Control.Monad.Catch.Pure"
+      ]
+    },
+    {
+      "file": "explicit-exception-0.2.0.2.pkg",
+      "name": "explicit-exception",
+      "version": "0.2.0.2",
+      "size": 29611,
+      "sha256": "21db9940657e53ed234e76095b6c5f357874b9ec77c8e0058bcd37b3d4528d2d",
+      "depends": [
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.Exception.Asynchronous",
+        "Control.Monad.Exception.Asynchronous.Lazy",
+        "Control.Monad.Exception.Asynchronous.Strict",
+        "Control.Monad.Exception.Synchronous"
+      ]
+    },
+    {
+      "file": "fail-4.9.0.0.pkg",
+      "name": "fail",
+      "version": "4.9.0.0",
+      "size": 2577,
+      "sha256": "f0224b1ce39eee93bcc0f6a3f322d443ddd7e7ae98501e426bdc8b0eaca0fdca",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.Fail"
+      ]
+    },
+    {
+      "file": "fgl-5.8.3.1.pkg",
+      "name": "fgl",
+      "version": "5.8.3.1",
+      "size": 98068,
+      "sha256": "015bff2b60f56c18ed8de7a394ac3d64fae78302c395d174b4f88b2313ce1691",
+      "depends": [
+        "transformers-0.6.2.0",
+        "containers-0.8.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Graph.Inductive",
+        "Data.Graph.Inductive.Basic",
+        "Data.Graph.Inductive.Example",
+        "Data.Graph.Inductive.Graph",
+        "Data.Graph.Inductive.Internal.Heap",
+        "Data.Graph.Inductive.Internal.Queue",
+        "Data.Graph.Inductive.Internal.RootPath",
+        "Data.Graph.Inductive.Internal.Thread",
+        "Data.Graph.Inductive.Monad",
+        "Data.Graph.Inductive.Monad.IOArray",
+        "Data.Graph.Inductive.Monad.STArray",
+        "Data.Graph.Inductive.NodeMap",
+        "Data.Graph.Inductive.PatriciaTree",
+        "Data.Graph.Inductive.Query",
+        "Data.Graph.Inductive.Query.ArtPoint",
+        "Data.Graph.Inductive.Query.BCC",
+        "Data.Graph.Inductive.Query.BFS",
+        "Data.Graph.Inductive.Query.DFS",
+        "Data.Graph.Inductive.Query.Dominators",
+        "Data.Graph.Inductive.Query.GVD",
+        "Data.Graph.Inductive.Query.Indep",
+        "Data.Graph.Inductive.Query.MST",
+        "Data.Graph.Inductive.Query.MaxFlow",
+        "Data.Graph.Inductive.Query.MaxFlow2",
+        "Data.Graph.Inductive.Query.Monad",
+        "Data.Graph.Inductive.Query.SP",
+        "Data.Graph.Inductive.Query.TransClos",
+        "Data.Graph.Inductive.Tree"
+      ]
+    },
+    {
+      "file": "filepath-1.5.5.0.pkg",
+      "name": "filepath",
+      "version": "1.5.5.0",
+      "size": 44502,
+      "sha256": "1c5148b63c5076a0a73228e314fffb6309cd79d995a2e41a7e9f8c7a1df6acc1",
+      "depends": [
+        "exceptions-0.10.11",
+        "mtl-2.3.2",
+        "transformers-0.6.2.0",
+        "os-string-2.0.10",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.FilePath",
+        "System.FilePath.Posix",
+        "System.FilePath.Windows",
+        "System.OsPath",
+        "System.OsPath.Encoding",
+        "System.OsPath.Internal",
+        "System.OsPath.Posix",
+        "System.OsPath.Posix.Internal",
+        "System.OsPath.Types",
+        "System.OsPath.Windows",
+        "System.OsPath.Windows.Internal"
+      ]
+    },
+    {
+      "file": "fingertree-0.1.6.3.pkg",
+      "name": "fingertree",
+      "version": "0.1.6.3",
+      "size": 39322,
+      "sha256": "b42edb86f2db9556a755317f7955f1d18226a20530e498a4979556ee31fb3de9",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.FingerTree",
+        "Data.IntervalMap.FingerTree",
+        "Data.PriorityQueue.FingerTree"
+      ]
+    },
+    {
+      "file": "foldable1-classes-compat-0.1.3.pkg",
+      "name": "foldable1-classes-compat",
+      "version": "0.1.3",
+      "size": 124,
+      "sha256": "6b2a14b32420f9578aaf404fb9460a87bef00d7bc4ffa55535ea830b4d8a3681",
+      "depends": [],
+      "linkerOpts": [],
+      "exposedModules": []
+    },
+    {
+      "file": "granite-0.7.4.1.pkg",
+      "name": "granite",
+      "version": "0.7.4.1",
+      "size": 171313,
+      "sha256": "8050e3da8b529e8b6e081b420c4f4b4867bea9000c552223d07b43f933b2b59b",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Granite",
+        "Granite.Chart",
+        "Granite.Color",
+        "Granite.Data.Frame",
+        "Granite.Figure",
+        "Granite.Flame",
+        "Granite.Format",
+        "Granite.Position",
+        "Granite.Render.Chrome",
+        "Granite.Render.Pipeline",
+        "Granite.Render.Scene",
+        "Granite.Render.Svg",
+        "Granite.Render.Terminal",
+        "Granite.Scale",
+        "Granite.Spec",
+        "Granite.Stat",
+        "Granite.String",
+        "Granite.Svg"
+      ]
+    },
+    {
+      "file": "groups-0.5.3.pkg",
+      "name": "groups",
+      "version": "0.5.3",
+      "size": 12696,
+      "sha256": "ae05a3f0c7ac5c31ceb93474891b925f7b0ed2cba0f5cb3fbfa22785ad2a07ca",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Group"
+      ]
+    },
+    {
+      "file": "haskell-gi-overloading-1.0.pkg",
+      "name": "haskell-gi-overloading",
+      "version": "1.0",
+      "size": 122,
+      "sha256": "04b0a4577d782b8b468056615edc758746b8fdb30e5479991beeb852a66dd19b",
+      "depends": [],
+      "linkerOpts": [],
+      "exposedModules": []
+    },
+    {
+      "file": "haskell-lexer-1.2.1.pkg",
+      "name": "haskell-lexer",
+      "version": "1.2.1",
+      "size": 56056,
+      "sha256": "cbaf97b329826f5c6c3f19d2b46e24024f8d3561150dcc7d49d634e936cb06e6",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Language.Haskell.Lexer"
+      ]
+    },
+    {
+      "file": "heaps-0.4.1.pkg",
+      "name": "heaps",
+      "version": "0.4.1",
+      "size": 17678,
+      "sha256": "64489749146afe458a25bb9a9ac2341c8ac6cc7ce984dbf8274e9d8197ea4685",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Heap"
+      ]
+    },
+    {
+      "file": "hostname-1.0.pkg",
+      "name": "hostname",
+      "version": "1.0",
+      "size": 2302,
+      "sha256": "81987cbcd503a37e4196bd150e9c1cbbe303e159ab1c12a162e3867bdad3ca77",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Network.HostName"
+      ]
+    },
+    {
+      "file": "hspec-expectations-0.8.4.pkg",
+      "name": "hspec-expectations",
+      "version": "0.8.4",
+      "size": 7195,
+      "sha256": "aea0b8c6413024e93d6e16c5c961bf1338f1e7ce4215a4c8faba41b9bd8f8e28",
+      "depends": [
+        "call-stack-0.4.0",
+        "HUnit-1.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Test.Hspec.Expectations",
+        "Test.Hspec.Expectations.Contrib"
+      ]
+    },
+    {
+      "file": "indexed-traversable-0.1.4.pkg",
+      "name": "indexed-traversable",
+      "version": "0.1.4",
+      "size": 37758,
+      "sha256": "0aec87dde6ae6b861f29607458ba422a25b2b724f85c2e84e7aae098eb2a5104",
+      "depends": [
+        "containers-0.8.1",
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Foldable.WithIndex",
+        "Data.Foldable1.WithIndex",
+        "Data.Functor.WithIndex",
+        "Data.Traversable.WithIndex"
+      ]
+    },
+    {
+      "file": "iso8601-time-0.1.5.pkg",
+      "name": "iso8601-time",
+      "version": "0.1.5",
+      "size": 2858,
+      "sha256": "debd65233fd67268fd214250b5e084a2b68fc2473dbef7a3a3843c0fc4c90b8f",
+      "depends": [
+        "time-1.15",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Time.ISO8601"
+      ]
+    },
+    {
+      "file": "js-dgtable-0.5.2.pkg",
+      "name": "js-dgtable",
+      "version": "0.5.2",
+      "size": 2665,
+      "sha256": "cf21b6f52811a4259d7eb20857aea11cdbd55a3254734fac23d121ed0bdb1108",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Language.Javascript.DGTable"
+      ]
+    },
+    {
+      "file": "js-flot-0.8.3.pkg",
+      "name": "js-flot",
+      "version": "0.8.3",
+      "size": 6760,
+      "sha256": "d75f5761c88560c907379915634e1a94d49336459d121285e2a73c71724bf9a5",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Language.Javascript.Flot"
+      ]
+    },
+    {
+      "file": "js-jquery-3.7.1.pkg",
+      "name": "js-jquery",
+      "version": "3.7.1",
+      "size": 2847,
+      "sha256": "e0f4aee2d7313c215e62455c88884e9ae3934b40f958896453d558104be584c0",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Language.Javascript.JQuery"
+      ]
+    },
+    {
+      "file": "mime-types-0.1.2.2.pkg",
+      "name": "mime-types",
+      "version": "0.1.2.2",
+      "size": 18420,
+      "sha256": "0ab1d4f522d9325a37823094218ca8cb62dc6227326e125845946d3f1c46a344",
+      "depends": [
+        "containers-0.8.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Network.Mime"
+      ]
+    },
+    {
+      "file": "mmorph-1.2.2.pkg",
+      "name": "mmorph",
+      "version": "1.2.2",
+      "size": 13049,
+      "sha256": "1eef6975c43865164bbaa4636b2ae04a5fe3bddd522b57001a7115d8b4766198",
+      "depends": [
+        "mtl-2.3.2",
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.Morph",
+        "Control.Monad.Trans.Compose"
+      ]
+    },
+    {
+      "file": "monad-loops-0.4.3.pkg",
+      "name": "monad-loops",
+      "version": "0.4.3",
+      "size": 10574,
+      "sha256": "e6a13b5cafa7f83720795ea01c367944ffdee85c55be075b362aaf60ca2ae546",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.Loops"
+      ]
+    },
+    {
+      "file": "mtl-2.3.2.pkg",
+      "name": "mtl",
+      "version": "2.3.2",
+      "size": 47468,
+      "sha256": "ac0f30afd2f61d104b27e8e799796bf398e5c1a90857be5783778e3fb62143c2",
+      "depends": [
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.Accum",
+        "Control.Monad.Cont",
+        "Control.Monad.Cont.Class",
+        "Control.Monad.Error.Class",
+        "Control.Monad.Except",
+        "Control.Monad.Identity",
+        "Control.Monad.RWS",
+        "Control.Monad.RWS.CPS",
+        "Control.Monad.RWS.Class",
+        "Control.Monad.RWS.Lazy",
+        "Control.Monad.RWS.Strict",
+        "Control.Monad.Reader",
+        "Control.Monad.Reader.Class",
+        "Control.Monad.Select",
+        "Control.Monad.State",
+        "Control.Monad.State.Class",
+        "Control.Monad.State.Lazy",
+        "Control.Monad.State.Strict",
+        "Control.Monad.Trans",
+        "Control.Monad.Writer",
+        "Control.Monad.Writer.CPS",
+        "Control.Monad.Writer.Class",
+        "Control.Monad.Writer.Lazy",
+        "Control.Monad.Writer.Strict"
+      ]
+    },
+    {
+      "file": "mtl-compat-0.2.2.pkg",
+      "name": "mtl-compat",
+      "version": "0.2.2",
+      "size": 108,
+      "sha256": "d8e7a07e7107e4cfaa53ecb891c6788008f261d978a0aff61071c92e5f38d7f3",
+      "depends": [],
+      "linkerOpts": [],
+      "exposedModules": []
+    },
+    {
+      "file": "nanospec-0.2.2.pkg",
+      "name": "nanospec",
+      "version": "0.2.2",
+      "size": 5804,
+      "sha256": "ec00d7a571e74a2563bf9906aa5f32c6fc145b12d9a72a305ee691add84bdba9",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Test.Hspec"
+      ]
+    },
+    {
+      "file": "nats-1.1.2.pkg",
+      "name": "nats",
+      "version": "1.1.2",
+      "size": 104,
+      "sha256": "86a5e09663bcf29391c1c3072b69d45efff4899ebc54fdfc320777863652bc63",
+      "depends": [],
+      "linkerOpts": [],
+      "exposedModules": []
+    },
+    {
+      "file": "newtype-0.2.2.1.pkg",
+      "name": "newtype",
+      "version": "0.2.2.1",
+      "size": 5599,
+      "sha256": "7ca27643e9f8b2a66b5837e3e61f34cb2b6bf7ee03a605d3a7e744e0b144662b",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Newtype"
+      ]
+    },
+    {
+      "file": "numbers-3000.2.0.2.pkg",
+      "name": "numbers",
+      "version": "3000.2.0.2",
+      "size": 41986,
+      "sha256": "dcef65cd4655fdd5c7743f83eee2289ed5c73faeab4842ef7049381b00b689de",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Number.BigFloat",
+        "Data.Number.CReal",
+        "Data.Number.Dif",
+        "Data.Number.Fixed",
+        "Data.Number.FixedFunctions",
+        "Data.Number.Interval",
+        "Data.Number.Natural",
+        "Data.Number.Symbolic",
+        "Data.Number.Vectorspace"
+      ]
+    },
+    {
+      "file": "old-locale-1.0.0.7.pkg",
+      "name": "old-locale",
+      "version": "1.0.0.7",
+      "size": 5289,
+      "sha256": "a1e1ea1fb2bfc37769a423d511a1117f4e282e553f4a2e5ef1c1ee5a47a5e778",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.Locale"
+      ]
+    },
+    {
+      "file": "optparse-applicative-0.19.0.0.pkg",
+      "name": "optparse-applicative",
+      "version": "0.19.0.0",
+      "size": 96848,
+      "sha256": "2edc0de687c1c99de1602ad724bd23a392129b305a1897b6a9e949e39cd3e0d3",
+      "depends": [
+        "ansi-terminal-1.1.5",
+        "ansi-terminal-types-1.1.3",
+        "colour-2.3.7",
+        "prettyprinter-ansi-terminal-1.1.4",
+        "prettyprinter-1.7.2",
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Options.Applicative",
+        "Options.Applicative.Arrows",
+        "Options.Applicative.BashCompletion",
+        "Options.Applicative.Builder",
+        "Options.Applicative.Builder.Completer",
+        "Options.Applicative.Builder.Internal",
+        "Options.Applicative.Common",
+        "Options.Applicative.Extra",
+        "Options.Applicative.Help",
+        "Options.Applicative.Help.Chunk",
+        "Options.Applicative.Help.Core",
+        "Options.Applicative.Help.Levenshtein",
+        "Options.Applicative.Help.Pretty",
+        "Options.Applicative.Help.Types",
+        "Options.Applicative.Internal",
+        "Options.Applicative.NonEmpty",
+        "Options.Applicative.Types"
+      ]
+    },
+    {
+      "file": "os-string-2.0.10.pkg",
+      "name": "os-string",
+      "version": "2.0.10",
+      "size": 50408,
+      "sha256": "5c1e97e3cdc5c48c3886717e3efcc7dbd62b93880e2589ec20bc39e0efe7f70f",
+      "depends": [
+        "transformers-0.6.2.0",
+        "mtl-2.3.2",
+        "exceptions-0.10.11",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.OsString",
+        "System.OsString.Data.ByteString.Short",
+        "System.OsString.Data.ByteString.Short.Internal",
+        "System.OsString.Data.ByteString.Short.Word16",
+        "System.OsString.Encoding",
+        "System.OsString.Encoding.Internal",
+        "System.OsString.Internal",
+        "System.OsString.Internal.Exception",
+        "System.OsString.Internal.Types",
+        "System.OsString.Posix",
+        "System.OsString.Windows"
+      ]
+    },
+    {
+      "file": "parallel-3.3.0.0.pkg",
+      "name": "parallel",
+      "version": "3.3.0.0",
+      "size": 17697,
+      "sha256": "533229dd6f0ba30020655b7814c557e722cc2a607c3f18fcb06542f864d42d4f",
+      "depends": [
+        "containers-0.8.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Parallel",
+        "Control.Parallel.Strategies",
+        "Control.Seq"
+      ]
+    },
+    {
+      "file": "parsec-3.1.18.0.pkg",
+      "name": "parsec",
+      "version": "3.1.18.0",
+      "size": 61297,
+      "sha256": "9ddd29f66729bcea4a387403ef032ee45bdebfb1534eb81be31c12e109e883ae",
+      "depends": [
+        "transformers-0.6.2.0",
+        "mtl-2.3.2",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.Parsec",
+        "Text.Parsec.ByteString",
+        "Text.Parsec.ByteString.Lazy",
+        "Text.Parsec.Char",
+        "Text.Parsec.Combinator",
+        "Text.Parsec.Error",
+        "Text.Parsec.Expr",
+        "Text.Parsec.Language",
+        "Text.Parsec.Perm",
+        "Text.Parsec.Pos",
+        "Text.Parsec.Prim",
+        "Text.Parsec.String",
+        "Text.Parsec.Text",
+        "Text.Parsec.Text.Lazy",
+        "Text.Parsec.Token",
+        "Text.ParserCombinators.Parsec",
+        "Text.ParserCombinators.Parsec.Char",
+        "Text.ParserCombinators.Parsec.Combinator",
+        "Text.ParserCombinators.Parsec.Error",
+        "Text.ParserCombinators.Parsec.Expr",
+        "Text.ParserCombinators.Parsec.Language",
+        "Text.ParserCombinators.Parsec.Perm",
+        "Text.ParserCombinators.Parsec.Pos",
+        "Text.ParserCombinators.Parsec.Prim",
+        "Text.ParserCombinators.Parsec.Token"
+      ]
+    },
+    {
+      "file": "parser-combinators-1.4.0.pkg",
+      "name": "parser-combinators",
+      "version": "1.4.0",
+      "size": 18870,
+      "sha256": "cc390b01f86ac4e5d62510504c5d2ea76f2c6e7086b5a4e8f144e9e1f5020e4a",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Applicative.Combinators",
+        "Control.Applicative.Combinators.NonEmpty",
+        "Control.Applicative.Permutations",
+        "Control.Monad.Combinators",
+        "Control.Monad.Combinators.Expr",
+        "Control.Monad.Combinators.NonEmpty",
+        "Control.Monad.Permutations"
+      ]
+    },
+    {
+      "file": "polyparse-1.13.1.pkg",
+      "name": "polyparse",
+      "version": "1.13.1",
+      "size": 45490,
+      "sha256": "4b7eee721d5e0f0617bf75e26435230b7c7f264771d2702674ae777d42fe9c2f",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.Parse",
+        "Text.ParserCombinators.HuttonMeijer",
+        "Text.ParserCombinators.HuttonMeijerWallace",
+        "Text.ParserCombinators.Poly",
+        "Text.ParserCombinators.Poly.Base",
+        "Text.ParserCombinators.Poly.Lazy",
+        "Text.ParserCombinators.Poly.Lex",
+        "Text.ParserCombinators.Poly.Parser",
+        "Text.ParserCombinators.Poly.Plain",
+        "Text.ParserCombinators.Poly.Result",
+        "Text.ParserCombinators.Poly.State",
+        "Text.ParserCombinators.Poly.StateLazy",
+        "Text.ParserCombinators.Poly.StateParser"
+      ]
+    },
+    {
+      "file": "pretty-1.1.3.6.pkg",
+      "name": "pretty",
+      "version": "1.1.3.6",
+      "size": 34867,
+      "sha256": "d6eb5efa70826a94967a75fb8abdcdce9f14dd434194b4954ab9ddcbc9cc8925",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.PrettyPrint",
+        "Text.PrettyPrint.Annotated",
+        "Text.PrettyPrint.Annotated.HughesPJ",
+        "Text.PrettyPrint.Annotated.HughesPJClass",
+        "Text.PrettyPrint.HughesPJ",
+        "Text.PrettyPrint.HughesPJClass"
+      ]
+    },
+    {
+      "file": "prettyprinter-1.7.2.pkg",
+      "name": "prettyprinter",
+      "version": "1.7.2",
+      "size": 49722,
+      "sha256": "b7be87d59458f84c13a0413afd7a36d9e2e9263d3fccfa1015072060b8a7e970",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Prettyprinter",
+        "Prettyprinter.Internal",
+        "Prettyprinter.Internal.Debug",
+        "Prettyprinter.Internal.Type",
+        "Prettyprinter.Render.String",
+        "Prettyprinter.Render.Text",
+        "Prettyprinter.Render.Tutorials.StackMachineTutorial",
+        "Prettyprinter.Render.Tutorials.TreeRenderingTutorial",
+        "Prettyprinter.Render.Util.Panic",
+        "Prettyprinter.Render.Util.SimpleDocTree",
+        "Prettyprinter.Render.Util.StackMachine",
+        "Prettyprinter.Symbols.Ascii",
+        "Prettyprinter.Symbols.Unicode",
+        "Prettyprinter.Util"
+      ]
+    },
+    {
+      "file": "prettyprinter-ansi-terminal-1.1.4.pkg",
+      "name": "prettyprinter-ansi-terminal",
+      "version": "1.1.4",
+      "size": 11249,
+      "sha256": "5cafd088b7500976f742b9cdb66e6e39d177bbf5b4541ce48f282c6b24d9c8f0",
+      "depends": [
+        "prettyprinter-1.7.2",
+        "colour-2.3.7",
+        "ansi-terminal-types-1.1.3",
+        "ansi-terminal-1.1.5",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Prettyprinter.Render.Terminal",
+        "Prettyprinter.Render.Terminal.Internal"
+      ]
+    },
+    {
+      "file": "prettyprinter-compat-annotated-wl-pprint-1.1.1.pkg",
+      "name": "prettyprinter-compat-annotated-wl-pprint",
+      "version": "1.1.1",
+      "size": 9466,
+      "sha256": "a623db817fe648646126edb24cc79c8e75fee7ad2e9647a64bab256e14181f58",
+      "depends": [
+        "prettyprinter-1.7.2",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.PrettyPrint.Annotated.Leijen"
+      ]
+    },
+    {
+      "file": "prettyprinter-compat-ansi-wl-pprint-1.1.1.pkg",
+      "name": "prettyprinter-compat-ansi-wl-pprint",
+      "version": "1.1.1",
+      "size": 7522,
+      "sha256": "6ca386ac16ba9f16ed97deccf3d67556b7b4c41584e9219a27f33f38fbc6a0cf",
+      "depends": [
+        "ansi-terminal-1.1.5",
+        "ansi-terminal-types-1.1.3",
+        "colour-2.3.7",
+        "prettyprinter-ansi-terminal-1.1.4",
+        "prettyprinter-1.7.2",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.PrettyPrint.ANSI.Leijen"
+      ]
+    },
+    {
+      "file": "prettyprinter-compat-wl-pprint-1.0.2.pkg",
+      "name": "prettyprinter-compat-wl-pprint",
+      "version": "1.0.2",
+      "size": 5768,
+      "sha256": "42dc4a0472695f166481e0b13f646a6c0df3e0332bd7470edbb70daa04a85df6",
+      "depends": [
+        "prettyprinter-1.7.2",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.PrettyPrint.Leijen"
+      ]
+    },
+    {
+      "file": "psqueues-0.2.8.3.pkg",
+      "name": "psqueues",
+      "version": "0.2.8.3",
+      "size": 43729,
+      "sha256": "4aa205ee6e32412ad09bd9bfdefbe994179823486c78ef81dde30a24a0a2c9dc",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.HashPSQ",
+        "Data.IntPSQ",
+        "Data.OrdPSQ"
+      ]
+    },
+    {
+      "file": "quickcheck-io-0.2.0.pkg",
+      "name": "quickcheck-io",
+      "version": "0.2.0",
+      "size": 3684,
+      "sha256": "460c385dd7bf40b6605fa7d9f091ddd9c3f820f99d90daeba6415cff8080e0e5",
+      "depends": [
+        "random-mhs-1.3.2.2",
+        "time-1.15",
+        "splitmix-0.1.3.2",
+        "transformers-0.6.2.0",
+        "mtl-2.3.2",
+        "containers-0.8.1",
+        "QuickCheck-2.19.0.0",
+        "call-stack-0.4.0",
+        "HUnit-1.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Test.QuickCheck.IO"
+      ]
+    },
+    {
+      "file": "random-mhs-1.3.2.2.pkg",
+      "name": "random-mhs",
+      "version": "1.3.2.2",
+      "size": 65557,
+      "sha256": "96bf7603498a9fd95368b8f068dacc43d29c1a9ce87880670b78dc904d3f62e2",
+      "depends": [
+        "time-1.15",
+        "splitmix-0.1.3.2",
+        "transformers-0.6.2.0",
+        "mtl-2.3.2",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.Random",
+        "System.Random.Internal",
+        "System.Random.Stateful"
+      ]
+    },
+    {
+      "file": "reflection-2.1.9.pkg",
+      "name": "reflection",
+      "version": "2.1.9",
+      "size": 33661,
+      "sha256": "80729d5904d8bfc696928d5376099ad361e38899e4fa387b2f995201e8a6c472",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Reflection"
+      ]
+    },
+    {
+      "file": "regex-base-0.94.0.3.pkg",
+      "name": "regex-base",
+      "version": "0.94.0.3",
+      "size": 17329,
+      "sha256": "dea2883498ee701294d9294a7a557c9a0c963b2bf2a98943b544dbb5cbffc56c",
+      "depends": [
+        "containers-0.8.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.Regex.Base",
+        "Text.Regex.Base.Context",
+        "Text.Regex.Base.Impl",
+        "Text.Regex.Base.RegexLike"
+      ]
+    },
+    {
+      "file": "safe-0.3.21.pkg",
+      "name": "safe",
+      "version": "0.3.21",
+      "size": 24145,
+      "sha256": "0163fbe72a2f26e36eb8ecc4ef38141f32143aac18125daf5ef10c121f94b73c",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Safe",
+        "Safe.Exact",
+        "Safe.Foldable",
+        "Safe.Partial"
+      ]
+    },
+    {
+      "file": "semigroups-0.20.1.pkg",
+      "name": "semigroups",
+      "version": "0.20.1",
+      "size": 4703,
+      "sha256": "eb4ab6ff287ccd650f97805ba3c624225398b9ee6d7e1f55e1a1c1b5d9687cd0",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Semigroup.Generic"
+      ]
+    },
+    {
+      "file": "simple-affine-space-0.2.1.pkg",
+      "name": "simple-affine-space",
+      "version": "0.2.1",
+      "size": 17101,
+      "sha256": "1f5ccadf19d5a78af00308ad483b9698c4d619e45013b8ba4ab96d1fa02626a5",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.AffineSpace",
+        "Data.Point2",
+        "Data.Point3",
+        "Data.Vector2",
+        "Data.Vector3",
+        "Data.VectorSpace"
+      ]
+    },
+    {
+      "file": "split-0.2.5.1.pkg",
+      "name": "split",
+      "version": "0.2.5.1",
+      "size": 14216,
+      "sha256": "a3514275c9304046b00c60ae5923891ecd381f322537075e11645cf3a54065f8",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.List.Split",
+        "Data.List.Split.Internals"
+      ]
+    },
+    {
+      "file": "splitmix-0.1.3.2.pkg",
+      "name": "splitmix",
+      "version": "0.1.3.2",
+      "size": 10774,
+      "sha256": "e395e2c8bebda96fcba7a7fae4fd340bc136c5ef4f624d14980dbfdea16ac051",
+      "depends": [
+        "time-1.15",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.Random.SplitMix",
+        "System.Random.SplitMix32"
+      ]
+    },
+    {
+      "file": "stm-chans-3.0.0.11.pkg",
+      "name": "stm-chans",
+      "version": "3.0.0.11",
+      "size": 12792,
+      "sha256": "6a41825a4f89feb241ff804f903c6b8487e5b21968ac907e93f287db345be865",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Concurrent.STM.TBChan",
+        "Control.Concurrent.STM.TBMChan",
+        "Control.Concurrent.STM.TBMQueue",
+        "Control.Concurrent.STM.TMChan",
+        "Control.Concurrent.STM.TMQueue"
+      ]
+    },
+    {
+      "file": "tagged-0.9.pkg",
+      "name": "tagged",
+      "version": "0.9",
+      "size": 10951,
+      "sha256": "25ee6fc85fba51435c80c5841b6fab2f2b97c2a3aed7c7159072df475c8cd7a1",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Tagged",
+        "Data.Tagged.Foreign"
+      ]
+    },
+    {
+      "file": "tagsoup-0.14.8.pkg",
+      "name": "tagsoup",
+      "version": "0.14.8",
+      "size": 65050,
+      "sha256": "5c22a7613658a564e99ac35b9a4fb4373df210d2da93c1d27ce6d67e8530033e",
+      "depends": [
+        "containers-0.8.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.HTML.TagSoup",
+        "Text.HTML.TagSoup.Entity",
+        "Text.HTML.TagSoup.Match",
+        "Text.HTML.TagSoup.Tree",
+        "Text.StringLike"
+      ]
+    },
+    {
+      "file": "tardis-0.5.0.1.pkg",
+      "name": "tardis",
+      "version": "0.5.0.1",
+      "size": 10129,
+      "sha256": "2093abd8a7933fedb891a4f22b8df51c019f5fefc5911c33bfe72e9ddf591249",
+      "depends": [
+        "mmorph-1.2.2",
+        "transformers-0.6.2.0",
+        "mtl-2.3.2",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.Tardis",
+        "Control.Monad.Tardis.Class",
+        "Control.Monad.Trans.Tardis"
+      ]
+    },
+    {
+      "file": "terminfo-0.4.1.7.pkg",
+      "name": "terminfo",
+      "version": "0.4.1.7",
+      "size": 21630,
+      "sha256": "f4332e6f4235886b44352ab6af31ee86c497f20b025e895254079ae6c0981e7e",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.Console.Terminfo",
+        "System.Console.Terminfo.Base",
+        "System.Console.Terminfo.Color",
+        "System.Console.Terminfo.Cursor",
+        "System.Console.Terminfo.Edit",
+        "System.Console.Terminfo.Effects",
+        "System.Console.Terminfo.Keys"
+      ]
+    },
+    {
+      "file": "these-1.2.1.pkg",
+      "name": "these",
+      "version": "1.2.1",
+      "size": 20722,
+      "sha256": "17fead74727bf58a5ea9230099e23695bd1b18e58db7082da004a454acc7ad3a",
+      "depends": [
+        "containers-0.8.1",
+        "binary-0.8.9.2",
+        "assoc-1.1.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Functor.These",
+        "Data.These",
+        "Data.These.Combinators"
+      ]
+    },
+    {
+      "file": "time-1.15.pkg",
+      "name": "time",
+      "version": "1.15",
+      "size": 113554,
+      "sha256": "f1684be8892a2b18a4664a2878cb39dfa4b4902f1655cd21ec8701062304091d",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Time",
+        "Data.Time.Calendar",
+        "Data.Time.Calendar.Easter",
+        "Data.Time.Calendar.Julian",
+        "Data.Time.Calendar.Month",
+        "Data.Time.Calendar.MonthDay",
+        "Data.Time.Calendar.OrdinalDate",
+        "Data.Time.Calendar.Quarter",
+        "Data.Time.Calendar.WeekDate",
+        "Data.Time.Clock",
+        "Data.Time.Clock.POSIX",
+        "Data.Time.Clock.System",
+        "Data.Time.Clock.TAI",
+        "Data.Time.Format",
+        "Data.Time.Format.ISO8601",
+        "Data.Time.LocalTime"
+      ]
+    },
+    {
+      "file": "time-locale-compat-0.1.1.5.pkg",
+      "name": "time-locale-compat",
+      "version": "0.1.1.5",
+      "size": 2155,
+      "sha256": "e7991cbb581d5ffc40dce3b5dbf3de0c477a0f73b3a5b4cee0fc1f28e7915061",
+      "depends": [
+        "time-1.15",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Time.Locale.Compat"
+      ]
+    },
+    {
+      "file": "time-units-1.0.0.pkg",
+      "name": "time-units",
+      "version": "1.0.0",
+      "size": 14400,
+      "sha256": "bb5bcdcf4f2e1c24e540ad62a35f4e8a5385fb104063749a51ec149500cf5123",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Time.Units"
+      ]
+    },
+    {
+      "file": "timeit-2.0.pkg",
+      "name": "timeit",
+      "version": "2.0",
+      "size": 3147,
+      "sha256": "e01a2f99749874046d57e345ad3ea8b37ab085a4bd7da5943ebe8256f87c9cb0",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.TimeIt"
+      ]
+    },
+    {
+      "file": "transformers-0.6.2.0.pkg",
+      "name": "transformers",
+      "version": "0.6.2.0",
+      "size": 95424,
+      "sha256": "0a539d7b32f631b33344836a10aa2e26bd5d6661dcf2deab8a96f3e3eefcc5e8",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Applicative.Backwards",
+        "Control.Applicative.Lift",
+        "Control.Monad.Signatures",
+        "Control.Monad.Trans.Accum",
+        "Control.Monad.Trans.Class",
+        "Control.Monad.Trans.Cont",
+        "Control.Monad.Trans.Except",
+        "Control.Monad.Trans.Identity",
+        "Control.Monad.Trans.Maybe",
+        "Control.Monad.Trans.RWS",
+        "Control.Monad.Trans.RWS.CPS",
+        "Control.Monad.Trans.RWS.Lazy",
+        "Control.Monad.Trans.RWS.Strict",
+        "Control.Monad.Trans.Reader",
+        "Control.Monad.Trans.Select",
+        "Control.Monad.Trans.State",
+        "Control.Monad.Trans.State.Lazy",
+        "Control.Monad.Trans.State.Strict",
+        "Control.Monad.Trans.Writer",
+        "Control.Monad.Trans.Writer.CPS",
+        "Control.Monad.Trans.Writer.Lazy",
+        "Control.Monad.Trans.Writer.Strict",
+        "Data.Functor.Constant",
+        "Data.Functor.Reverse"
+      ]
+    },
+    {
+      "file": "transformers-base-0.4.6.1.pkg",
+      "name": "transformers-base",
+      "version": "0.4.6.1",
+      "size": 6946,
+      "sha256": "2d920c3fec9c47ceeb7206d8a6d92d3ba967a5333c2c364b7d73bae576f0cb2e",
+      "depends": [
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.Base"
+      ]
+    },
+    {
+      "file": "transformers-compat-0.8.pkg",
+      "name": "transformers-compat",
+      "version": "0.8",
+      "size": 2075,
+      "sha256": "8db5d42d60043e4dc12f75712b4d31843c6fcd83f58713e3e9f1e3d8853b6c68",
+      "depends": [
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.Trans.Instances"
+      ]
+    },
+    {
+      "file": "unbounded-delays-0.1.1.1.pkg",
+      "name": "unbounded-delays",
+      "version": "0.1.1.1",
+      "size": 4132,
+      "sha256": "431096c5690813ce5a6379ca7bb555da0b17ef218e9d16fe49508edae0935f0e",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Concurrent.Thread.Delay",
+        "Control.Concurrent.Timeout"
+      ]
+    },
+    {
+      "file": "unliftio-core-0.2.1.0.pkg",
+      "name": "unliftio-core",
+      "version": "0.2.1.0",
+      "size": 4894,
+      "sha256": "c1ee9886223ede9b9bc7fd15d0694f8076f925e8a20f4649883f0471272afa1f",
+      "depends": [
+        "transformers-0.6.2.0",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Control.Monad.IO.Unlift"
+      ]
+    },
+    {
+      "file": "unordered-containers-0.2.21.1.pkg",
+      "name": "unordered-containers",
+      "version": "0.2.21.1",
+      "size": 71084,
+      "sha256": "0420e37b553495ee15d662c1efac523f86b8291c973251fe578d08459770b446",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.HashMap.Internal",
+        "Data.HashMap.Internal.Array",
+        "Data.HashMap.Internal.Debug",
+        "Data.HashMap.Internal.List",
+        "Data.HashMap.Internal.ST",
+        "Data.HashMap.Internal.Strict",
+        "Data.HashMap.Lazy",
+        "Data.HashMap.Strict",
+        "Data.HashSet",
+        "Data.HashSet.Internal"
+      ]
+    },
+    {
+      "file": "vault-0.3.2.0.pkg",
+      "name": "vault",
+      "version": "0.3.2.0",
+      "size": 11393,
+      "sha256": "c33a06ebc7801ac0798ed0d5af4bc8b1de51df7bf2edd01e9cdc3f1a9798a7b4",
+      "depends": [
+        "containers-0.8.1",
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Unique.Really",
+        "Data.Vault.Lazy",
+        "Data.Vault.ST.Lazy",
+        "Data.Vault.ST.Strict",
+        "Data.Vault.Strict",
+        "Internal.Data.Vault.ST.IORef"
+      ]
+    },
+    {
+      "file": "void-0.7.4.pkg",
+      "name": "void",
+      "version": "0.7.4",
+      "size": 2004,
+      "sha256": "28b77573b67a9cedff9701e72f309b4f36e08baf530ab6920e8287085ea81a3c",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.Void.Unsafe"
+      ]
+    },
+    {
+      "file": "xdg-basedir-0.2.2.pkg",
+      "name": "xdg-basedir",
+      "version": "0.2.2",
+      "size": 3461,
+      "sha256": "4493f41fbad4e6ca29d5700bfa3310cc4f7163ca66ada85f95c77a37c5671233",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "System.Environment.XDG.BaseDir"
+      ]
+    },
+    {
+      "file": "xhtml-3000.2.2.1.pkg",
+      "name": "xhtml",
+      "version": "3000.2.2.1",
+      "size": 32098,
+      "sha256": "c412729536c8140ce7aa49e069f97c19a34fba6aec3939c3e5fc78e89f020f89",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.XHtml",
+        "Text.XHtml.Debug",
+        "Text.XHtml.Frameset",
+        "Text.XHtml.Strict",
+        "Text.XHtml.Table",
+        "Text.XHtml.Transitional"
+      ]
+    },
+    {
+      "file": "xml-1.3.14.pkg",
+      "name": "xml",
+      "version": "1.3.14",
+      "size": 34771,
+      "sha256": "7ae83b4fa7a61150b3be92708da26cc07a9602a7ee76f7e458bb5b219ca0bc22",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Text.XML.Light",
+        "Text.XML.Light.Cursor",
+        "Text.XML.Light.Input",
+        "Text.XML.Light.Lexer",
+        "Text.XML.Light.Output",
+        "Text.XML.Light.Proc",
+        "Text.XML.Light.Types"
+      ]
+    },
+    {
+      "file": "xml-types-0.3.8.pkg",
+      "name": "xml-types",
+      "version": "0.3.8",
+      "size": 15545,
+      "sha256": "acc972d94e0fbd72949ec37e7ee01adfb7237982663d534953d9a489ae687c9e",
+      "depends": [
+        "base-0.18.8.0"
+      ],
+      "linkerOpts": [],
+      "exposedModules": [
+        "Data.XML.Types"
+      ]
+    }
+  ]
+}
