@@ -1,0 +1,110 @@
+Diff-2.0.1.pkg pretty-1.1.3.6 base-0.18.9.0
+HUnit-1.6.2.0.pkg call-stack-0.4.0 base-0.18.9.0
+PSQueue-1.2.2.pkg base-0.18.9.0
+QuickCheck-2.19.0.0.pkg containers-0.8.1 mtl-2.3.2 transformers-0.6.2.0 splitmix-0.1.3.2 time-1.15 random-mhs-1.3.2.2 base-0.18.9.0
+StateVar-1.2.2.pkg base-0.18.9.0
+ansi-terminal-1.1.5.pkg ansi-terminal-types-1.1.3 colour-2.3.7 base-0.18.9.0
+ansi-terminal-types-1.1.3.pkg colour-2.3.7 base-0.18.9.0
+assoc-1.1.1.pkg base-0.18.9.0
+async-2.2.6.pkg unordered-containers-0.2.21.1 base-0.18.9.0
+base-0.18.9.0.pkg
+base-orphans-0.9.4.pkg base-0.18.9.0
+bifunctor-classes-compat-0.1.1.pkg
+bimap-0.4.0.pkg containers-0.8.1 transformers-0.6.2.0 mtl-2.3.2 exceptions-0.10.11 base-0.18.9.0
+binary-0.8.9.2.pkg +c containers-0.8.1 base-0.18.9.0
+byteable-0.1.1.pkg +c base-0.18.9.0
+bytestring-builder-0.10.8.2.0.pkg
+call-stack-0.4.0.pkg base-0.18.9.0
+case-insensitive-1.2.2.0.pkg base-0.18.9.0
+casing-0.1.4.1.pkg split-0.2.5.1 base-0.18.9.0
+character-ps-0.1.pkg base-0.18.9.0
+clock-0.8.4.pkg base-0.18.9.0
+colour-2.3.7.pkg +c base-0.18.9.0
+comonad-5.0.10.pkg indexed-traversable-0.1.4 distributive-0.6.3 containers-0.8.1 tagged-0.9 transformers-0.6.2.0 base-0.18.9.0
+composition-2.0.pkg base-0.18.9.0
+containers-0.8.1.pkg base-0.18.9.0
+contravariant-1.5.6.pkg StateVar-1.2.2 transformers-0.6.2.0 base-0.18.9.0
+cpphs-1.20.10.pkg time-1.15 polyparse-1.13.1 base-0.18.9.0
+cpu-0.1.2.pkg +c base-0.18.9.0
+data-accessor-0.2.3.1.pkg containers-0.8.1 transformers-0.6.2.0 base-0.18.9.0
+data-array-byte-0.1.0.2.pkg
+data-binary-ieee754-0.4.4.pkg containers-0.8.1 binary-0.8.9.2 base-0.18.9.0
+data-default-0.8.0.2.pkg containers-0.8.1 base-0.18.9.0
+data-default-class-0.2.0.0.pkg containers-0.8.1 data-default-0.8.0.2 base-0.18.9.0
+data-ordlist-0.4.7.0.pkg base-0.18.9.0
+distributive-0.6.3.pkg tagged-0.9 transformers-0.6.2.0 base-0.18.9.0
+dlist-1.0.pkg base-0.18.9.0
+edit-distance-0.2.2.1.pkg containers-0.8.1 base-0.18.9.0
+exceptions-0.10.11.pkg mtl-2.3.2 transformers-0.6.2.0 base-0.18.9.0
+explicit-exception-0.2.0.2.pkg transformers-0.6.2.0 base-0.18.9.0
+fail-4.9.0.0.pkg base-0.18.9.0
+fgl-5.8.3.1.pkg transformers-0.6.2.0 containers-0.8.1 base-0.18.9.0
+filepath-1.5.5.0.pkg exceptions-0.10.11 mtl-2.3.2 transformers-0.6.2.0 os-string-2.0.10 base-0.18.9.0
+fingertree-0.1.6.3.pkg base-0.18.9.0
+foldable1-classes-compat-0.1.3.pkg
+granite-0.7.4.1.pkg base-0.18.9.0
+groups-0.5.3.pkg base-0.18.9.0
+haskell-gi-overloading-1.0.pkg
+haskell-lexer-1.2.1.pkg base-0.18.9.0
+heaps-0.4.1.pkg base-0.18.9.0
+hostname-1.0.pkg base-0.18.9.0
+hspec-expectations-0.8.4.pkg call-stack-0.4.0 HUnit-1.6.2.0 base-0.18.9.0
+indexed-traversable-0.1.4.pkg containers-0.8.1 transformers-0.6.2.0 base-0.18.9.0
+iso8601-time-0.1.5.pkg time-1.15 base-0.18.9.0
+js-dgtable-0.5.2.pkg +c base-0.18.9.0
+js-flot-0.8.3.pkg +c base-0.18.9.0
+js-jquery-3.7.1.pkg +c base-0.18.9.0
+mime-types-0.1.2.2.pkg containers-0.8.1 base-0.18.9.0
+mmorph-1.2.2.pkg mtl-2.3.2 transformers-0.6.2.0 base-0.18.9.0
+monad-loops-0.4.3.pkg base-0.18.9.0
+mtl-2.3.2.pkg transformers-0.6.2.0 base-0.18.9.0
+mtl-compat-0.2.2.pkg
+nanospec-0.2.2.pkg base-0.18.9.0
+nats-1.1.2.pkg
+newtype-0.2.2.1.pkg base-0.18.9.0
+numbers-3000.2.0.2.pkg base-0.18.9.0
+old-locale-1.0.0.7.pkg base-0.18.9.0
+optparse-applicative-0.19.0.0.pkg ansi-terminal-1.1.5 ansi-terminal-types-1.1.3 colour-2.3.7 prettyprinter-ansi-terminal-1.1.4 prettyprinter-1.7.2 transformers-0.6.2.0 base-0.18.9.0
+os-string-2.0.10.pkg transformers-0.6.2.0 mtl-2.3.2 exceptions-0.10.11 base-0.18.9.0
+parallel-3.3.0.0.pkg containers-0.8.1 base-0.18.9.0
+parsec-3.1.18.0.pkg transformers-0.6.2.0 mtl-2.3.2 base-0.18.9.0
+parser-combinators-1.4.0.pkg base-0.18.9.0
+polyparse-1.13.1.pkg base-0.18.9.0
+pretty-1.1.3.6.pkg base-0.18.9.0
+prettyprinter-1.7.2.pkg base-0.18.9.0
+prettyprinter-ansi-terminal-1.1.4.pkg prettyprinter-1.7.2 colour-2.3.7 ansi-terminal-types-1.1.3 ansi-terminal-1.1.5 base-0.18.9.0
+prettyprinter-compat-annotated-wl-pprint-1.1.1.pkg prettyprinter-1.7.2 base-0.18.9.0
+prettyprinter-compat-ansi-wl-pprint-1.1.1.pkg ansi-terminal-1.1.5 ansi-terminal-types-1.1.3 colour-2.3.7 prettyprinter-ansi-terminal-1.1.4 prettyprinter-1.7.2 base-0.18.9.0
+prettyprinter-compat-wl-pprint-1.0.2.pkg prettyprinter-1.7.2 base-0.18.9.0
+psqueues-0.2.8.3.pkg base-0.18.9.0
+quickcheck-io-0.2.0.pkg random-mhs-1.3.2.2 time-1.15 splitmix-0.1.3.2 transformers-0.6.2.0 mtl-2.3.2 containers-0.8.1 QuickCheck-2.19.0.0 call-stack-0.4.0 HUnit-1.6.2.0 base-0.18.9.0
+random-mhs-1.3.2.2.pkg time-1.15 splitmix-0.1.3.2 transformers-0.6.2.0 mtl-2.3.2 base-0.18.9.0
+reflection-2.1.9.pkg base-0.18.9.0
+regex-base-0.94.0.3.pkg containers-0.8.1 base-0.18.9.0
+safe-0.3.21.pkg base-0.18.9.0
+semigroups-0.20.1.pkg base-0.18.9.0
+simple-affine-space-0.2.1.pkg base-0.18.9.0
+split-0.2.5.1.pkg base-0.18.9.0
+splitmix-0.1.3.2.pkg time-1.15 base-0.18.9.0
+stm-chans-3.0.0.11.pkg base-0.18.9.0
+tagged-0.9.pkg base-0.18.9.0
+tagsoup-0.14.8.pkg containers-0.8.1 base-0.18.9.0
+tardis-0.5.0.1.pkg mmorph-1.2.2 transformers-0.6.2.0 mtl-2.3.2 base-0.18.9.0
+terminfo-0.4.1.7.pkg base-0.18.9.0
+these-1.2.1.pkg containers-0.8.1 binary-0.8.9.2 assoc-1.1.1 base-0.18.9.0
+time-1.15.pkg +c base-0.18.9.0
+time-locale-compat-0.1.1.5.pkg time-1.15 base-0.18.9.0
+time-units-1.0.0.pkg base-0.18.9.0
+timeit-2.0.pkg base-0.18.9.0
+transformers-0.6.2.0.pkg base-0.18.9.0
+transformers-base-0.4.6.1.pkg transformers-0.6.2.0 base-0.18.9.0
+transformers-compat-0.8.pkg transformers-0.6.2.0 base-0.18.9.0
+unbounded-delays-0.1.1.1.pkg base-0.18.9.0
+unliftio-core-0.2.1.0.pkg transformers-0.6.2.0 base-0.18.9.0
+unordered-containers-0.2.21.1.pkg base-0.18.9.0
+vault-0.3.2.0.pkg containers-0.8.1 base-0.18.9.0
+void-0.7.4.pkg base-0.18.9.0
+xdg-basedir-0.2.2.pkg base-0.18.9.0
+xhtml-3000.2.2.1.pkg base-0.18.9.0
+xml-1.3.14.pkg base-0.18.9.0
+xml-types-0.3.8.pkg base-0.18.9.0
